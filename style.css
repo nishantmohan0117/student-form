@@ -1,0 +1,47 @@
+
+body {
+    background-color: orange;
+    font-family: "Times New Roman", serif;
+    color: black;
+}
+
+.container {
+    width: 325px;
+    margin-left: 30px;
+    padding: 5px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 22px;
+}
+
+p {
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 150px;
+    padding: 3px;
+}
+
+input[type="date"] {
+    width: 100px;
+}
+
+select {
+    width: 255px;
+    padding: 2px;
+}
+
+button {
+    padding: 3px 8px;
+    cursor: pointer;
+}
